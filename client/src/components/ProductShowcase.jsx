@@ -6,7 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { Zap, ArrowRight, Target } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import { cover } from "@/assets";
+import { bg1sm } from "@/assets";
 
 export default function ProductShowcase() {
     return (
@@ -44,7 +44,7 @@ export default function ProductShowcase() {
 
             <motion.div className="relative" whileHover={{ scale: 1.02 }} transition={{ duration: 0.3 }}>
                 <div className="relative  aspect-[16/12] rounded overflow-hidden bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-sm border border-white/20">
-                    <Image src={cover} alt="Premium nutrition products showcase" fill className="object-cover opacity-80" />
+                    <Image src={bg1sm} alt="Being Genuine Gold Standard Whey Protein in three flavours" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover object-[73%_center] opacity-80" />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
                     <div className="absolute bottom-6 left-6 text-white">
                         <p className="text-sm font-medium mb-1">Premium Collection</p>
